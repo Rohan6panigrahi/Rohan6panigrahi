@@ -21,10 +21,3 @@ I am passionate about electronics hardware design, semiconductor technology, VLS
 
 ---
 ⭐ Always learning, building and exploring the world of electronics!
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rohan6panigrahi&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohan6panigrahi&layout=compact&theme=tokyonight)
-
