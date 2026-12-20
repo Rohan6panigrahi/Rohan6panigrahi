@@ -15,29 +15,6 @@ I am passionate about electronics hardware design, semiconductor technology, VLS
 - Microcontroller Architecture
 - Digital Signal Processing
 
-## 💻 Technical Skills
-- **Programming:** C, Python, JavaScript
-- **HDL:** Verilog, VHDL
-- **Hardware:** Arduino, ESP32
-- **Software:** MATLAB, LTspice, Vivado
-- **Web:** HTML, CSS, JavaScript
-- **Tools:** Git, GitHub, VS Code
-
-## 🚀 Projects
-- 4×4 SRAM-Based Matrix Multiplier Using Verilog
-- Real-Time Doppler Radar Target Detection Using DSP
-- Noise-Filtered Precision Peak Detection System
-- Electronics Piano and Frequency Generation
-- Colour Code to Resistance Converter
-- MATLAB Modulation and Spectrum Analysis
-
-## 📚 Currently Learning
-- Digital VLSI Design
-- CMOS Circuit Design
-- FPGA Development
-- Embedded System Architecture
-- Semiconductor Device Physics
-
 ## 🤝 Connect With Me
 - LinkedIn: [https://linkedin.com/rohan-panigrahi-208494306](https://linkedin.com/)
 - GitHub: [https://github.com/Rohan6panigrahi](https://github.com/)
